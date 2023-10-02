@@ -1,3 +1,22 @@
+Bij alle basic layouts **behalve** layout 2 gebruik ik grid. 
+
+Bij al deze grid layouts is de opzet het zelfde. Ik gebruik de property ```display: grid``` om aan te geven dat het om een grid gaat. Daarna gebruik ik de property ```grid-template``` om de vorm aan de grid te geven. Hierbij werk ik met procenten en viewheight.
+
+Met ```grid-template``` bepaal ik de grid door van links naar rechts aan te geven welk element waar moet staan. Dit gaat laag voor laag, van boven naar beneden. Met de procenten en vh geef ik aan hoe hoog en of breed elementen moeten zijn.
+
+Voorbeeld:
+```
+        #basic-layout-9 {
+         display: grid;
+         grid-template:
+                    "header nav" 20% 
+                    "main main" 150vh
+                    "footer footer" 20% / 20%;
+       }
+```
+      
+Layout 2 is de enige layout waar ik flexbox heb gebruikt. Omdat alles onder elkaar staat, volstaat enkel ```display: block```. Dit zorgt ervoor dat alle elementen als bouwblokken onder elkaar komen te staan.
+
 # Basic 1 | 📅 2-10-2023
 
 ![IMG_0917](https://github.com/itsValyria/layout-in-css/assets/76444716/a55abc19-5440-48a8-93b4-4a0e2a8cbba7)
