@@ -5,7 +5,7 @@ Bij al deze grid layouts is de opzet het zelfde. Ik gebruik de property ```displ
 Met ```grid-template``` bepaal ik de grid door van links naar rechts aan te geven welk element waar moet staan. Dit gaat laag voor laag, van boven naar beneden. Met de procenten en vh geef ik aan hoe hoog en of breed elementen moeten zijn.
 
 Voorbeeld:
-```
+```css
         #basic-layout-9 {
          display: grid;
          grid-template:
