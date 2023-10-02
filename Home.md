@@ -1,1 +1,3 @@
-Welcome to the layout-in-css wiki!
+# Hoi!
+
+Welkom op de wiki van mijn CSS Layout deeltaak.
